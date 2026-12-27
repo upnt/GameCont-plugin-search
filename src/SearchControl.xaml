@@ -1,0 +1,23 @@
+<UserControl x:Class="GameCont.Plugin.Search.SearchControl"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             Loaded="OnLoaded" Unloaded="OnUnloaded">
+    <Grid Width="300">
+        <TextBox x:Name="SearchBox" Padding="32,7,8,7" TextChanged="SearchBox_TextChanged"/>
+        <TextBlock Text="⌕" FontSize="16" Foreground="{StaticResource MutedBrush}" Margin="11,0,0,0"
+                   VerticalAlignment="Center" IsHitTestVisible="False"/>
+        <TextBlock Text="ゲームを検索  (Ctrl+F)" Foreground="#5C6370" Margin="33,0,0,0" VerticalAlignment="Center"
+                   IsHitTestVisible="False">
+            <TextBlock.Style>
+                <Style TargetType="TextBlock">
+                    <Setter Property="Visibility" Value="Collapsed"/>
+                    <Style.Triggers>
+                        <DataTrigger Binding="{Binding Text, ElementName=SearchBox}" Value="">
+                            <Setter Property="Visibility" Value="Visible"/>
+                        </DataTrigger>
+                    </Style.Triggers>
+                </Style>
+            </TextBlock.Style>
+        </TextBlock>
+    </Grid>
+</UserControl>

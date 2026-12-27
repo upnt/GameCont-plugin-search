@@ -1,0 +1,10 @@
+{
+  "id": "search",
+  "name": "検索",
+  "version": "1.0.0",
+  "category": "filter",
+  "description": "名前でゲームを探す検索欄を、右上に追加します（Ctrl+F）。",
+  "author": "upnt",
+  "apiVersion": 2,
+  "assembly": "GameCont.Plugin.Search.dll"
+}
